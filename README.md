@@ -2,4 +2,4 @@
 
 Minesweeper game made with Python and pygame.
 
-Run: python minesweeper_final.py
+Run: python minesweeper.py
